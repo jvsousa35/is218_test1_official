@@ -73,3 +73,11 @@ git status
 ```
 
 Then confirm that the final commit on your fork's `main` branch has a successful **Assessment Tests** GitHub Actions run. Submit both the fork URL and the matching successful Actions run URL.
+
+## Virtual Environment
+
+The .venv directory is ignored because it contains local,
+machine-specific dependencies that can be recreated.
+The requirements.txt file is committed so other developers
+can install the same dependencies and reproduce the project
+environment.
